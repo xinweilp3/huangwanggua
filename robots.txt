@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xinweilp3.github.io/huangwanggua/sitemap.xml
